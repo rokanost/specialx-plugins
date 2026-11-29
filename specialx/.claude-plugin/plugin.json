@@ -1,0 +1,35 @@
+{
+  "name": "specialx",
+  "displayName": "SpecialX",
+  "version": "1.0.0",
+  "description": "Run content, marketing and online stores from one chat: plan campaigns, produce assets, publish to social, run Facebook and Instagram ads, and build stores and funnels.",
+  "author": {
+    "name": "SpecialX",
+    "email": "support@specialx.ai",
+    "url": "https://specialx.ai"
+  },
+  "homepage": "https://specialx.ai",
+  "repository": "https://github.com/rokanost/specialx-plugins",
+  "license": "MIT",
+  "keywords": [
+    "social media marketing",
+    "content calendar",
+    "schedule posts",
+    "marketing automation",
+    "Facebook ads",
+    "Instagram ads",
+    "product photos",
+    "video ads",
+    "online store",
+    "landing page",
+    "quiz funnel",
+    "website builder",
+    "AI agent",
+    "workflow"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://specialx.ai/mcp",
+  "supportUrl": "https://specialx.ai/mcp",
+  "privacyPolicyUrl": "https://specialx.ai/privacy-policy",
+  "termsOfServiceUrl": "https://specialx.ai/terms-of-use-agreement"
+}

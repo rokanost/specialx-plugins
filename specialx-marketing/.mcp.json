@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "specialx": {
+      "type": "http",
+      "url": "https://specialx.ai/api/mcp/claude"
+    }
+  }
+}

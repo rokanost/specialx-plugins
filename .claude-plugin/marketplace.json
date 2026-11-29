@@ -1,0 +1,23 @@
+{
+  "name": "specialx",
+  "owner": {
+    "name": "SpecialX",
+    "email": "support@specialx.ai",
+    "url": "https://specialx.ai"
+  },
+  "description": "SpecialX plugins: run content, marketing and online stores from your AI assistant.",
+  "plugins": [
+    {
+      "name": "specialx-marketing",
+      "source": "./specialx-marketing",
+      "description": "Run marketing, social media and online stores from one chat: plan campaigns, schedule posts, run Facebook and Instagram ads, and build stores and funnels.",
+      "category": "productivity"
+    },
+    {
+      "name": "specialx",
+      "source": "./specialx",
+      "description": "Run content, marketing and online stores from one chat: plan campaigns, produce assets, publish to social, run Facebook and Instagram ads, and build stores and funnels.",
+      "category": "productivity"
+    }
+  ]
+}
