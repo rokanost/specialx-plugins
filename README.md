@@ -1,6 +1,6 @@
 # SpecialX plugins
 
-Run content, marketing and online stores from your AI assistant: plan campaigns, publish to social, run Facebook and Instagram ads, and build stores and funnels.
+Social media scheduling, AI content creation, Facebook and Instagram ads, and online stores from your AI assistant. Plan a content calendar, schedule and publish posts to Instagram, Facebook, TikTok, YouTube, X (Twitter), LinkedIn and Threads, run Meta ad campaigns, track analytics, and build stores, landing pages and quiz funnels.
 
 Two plugins, both connecting to SpecialX's hosted MCP server. You sign in with your SpecialX account the first time; nothing to install or configure.
 
