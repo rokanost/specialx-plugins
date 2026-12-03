@@ -4,8 +4,8 @@ Online business builder and marketing automation for brands and agencies. Build 
 
 Two plugins, both connecting to SpecialX's hosted MCP server. You sign in with your SpecialX account the first time; nothing to install or configure.
 
-- `specialx-marketing`: social posting from your own media, websites and stores, ads, analytics and scheduled agents. Server `https://specialx.ai/api/mcp/claude`.
-- `specialx`: everything above plus image, video and voiceover generation and workflows. Server `https://specialx.ai/api/mcp/apps`.
+- `specialx-marketing`: social posting from your own media, websites and stores, ads, analytics and scheduled agents. Listed in the Claude directory.
+- `specialx`: the same, plus media creation and workflows. Installed from the Grok plugin marketplace.
 
 ## Claude
 
@@ -14,15 +14,15 @@ Two plugins, both connecting to SpecialX's hosted MCP server. You sign in with y
 /plugin install specialx-marketing@specialx
 ```
 
-Or add SpecialX from the Claude connectors directory. To use generation in Claude, add `https://specialx.ai/api/mcp/apps` as a custom connector.
+Or add SpecialX from the Claude directory.
 
 ## Grok Build
 
 Install `specialx` from the Grok plugin marketplace.
 
-## Any other MCP client
+## Other assistants
 
-Add a remote MCP server with the URL `https://specialx.ai/api/mcp/apps`. It uses OAuth, so your client will open a SpecialX sign-in page.
+See [specialx.ai/mcp](https://specialx.ai/mcp).
 
 ## Support
 
